@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("Denali")]
+[assembly: AssemblyTitle("Fuji")]
 [assembly: AssemblyDescription("A simple library")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("Amazon")]
-[assembly: AssemblyProduct("Denali")]
+[assembly: AssemblyProduct("Fuji")]
 [assembly: AssemblyCopyright("Copyright © Amazon 2025")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // The following GUID is for the ID of the typelib if this project is exposed to COM
-[assembly: Guid("07db5b5e-70ae-43bb-9b80-6682978f9606")]
+[assembly: Guid("6207932B-3AC7-4B7F-816F-0C0C050F7837")]
 
 // Version information for an assembly consists of the following four values:
 //
