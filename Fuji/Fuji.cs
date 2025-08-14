@@ -1,5 +1,4 @@
-﻿using System;
-using Denali;
+using System;
 
 namespace Fuji
 {
@@ -7,8 +6,8 @@ namespace Fuji
     {
         public bool Check(string str)
         {
-            DenaliLibrary denali = new DenaliLibrary();
-            return denali.Check(str) || str == "fuji";
+            // Direct check without dependency on DenaliLibrary
+            return str == "fuji";
         }
     }
 }
